@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/abellams/Desktop/01 Projects/mojmaj-bigbook/bigbook-app/app/layout\":[\"static/media/e18f83c737786aa7-s.p.woff2\",\"static/media/7b89a4fd5e90ede0-s.p.woff2\",\"static/media/636a5ac981f94f8b-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"

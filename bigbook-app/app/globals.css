@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .font-display {
+    font-family: var(--font-display), Georgia, serif;
+  }
+  .animate-fade-up {
+    animation: fadeUp 0.5s ease-out forwards;
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+}
+
+@layer base {
+  :root {
+    --mm-bg: #090303;
+    --mm-surface-1: #140605;
+    --mm-surface-2: #1e0c08;
+    --mm-surface-3: #2a1210;
+    --mm-red: #b42101;
+    --mm-burgundy: #611201;
+    --mm-green: #114d31;
+    --mm-cream: #f0e8c8;
+    --mm-cream-muted: #c9b99a;
+    --mm-masuk: #22c55e;
+    --mm-keluar: #ef4444;
+    --mm-border: rgba(42, 18, 16, 0.7);
+    --radius: 0.75rem;
+  }
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  body {
+    background-color: var(--mm-bg);
+    color: var(--mm-cream);
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html {
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+}
